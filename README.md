@@ -17,10 +17,15 @@ and about 300 participants.<br>
 💚 **People's Choice Award**: voted the favourite project by the visitors and participants of the final showcase at
 the Prince Henry Centre, UNSW, on 23 October 2026.
 
-<p align="center"><img src="docs/images/seedstick-render.jpg" alt="SeedStick prototype in the soil (Blender render)" width="460"></p>
+<p align="center">
+  <img src="docs/images/photos/seedstick-trophies.jpg" alt="The finished SeedStick prototype leaning against a tree, with both trophies" height="500">
+  &nbsp;
+  <img src="docs/images/seedstick-render.jpg" alt="SeedStick render with the main modules labelled" height="500">
+</p>
 
-<p align="center"><em>The SeedStick prototype: magazine, metering wheel, handle with control unit, power module,
-sight window with IR sensor and the planting foot with its moisture sensor.</em></p>
+<p align="center"><em>Left: the finished prototype with both trophies on the UNSW campus. Right: the design, with
+magazine, metering wheel, handle with control unit, power module, sight window with IR sensor and the planting foot
+with its moisture sensor.</em></p>
 
 ## Contents
 
@@ -32,6 +37,7 @@ sight window with IR sensor and the planting foot with its moisture sensor.</em>
 - [Build your own](#build-your-own)
 - [Repository structure](#repository-structure)
 - [Design decisions](#design-decisions)
+- [Final showcase](#final-showcase)
 - [Poster](#poster)
 - [Team and acknowledgements](#team-and-acknowledgements)
 - [Licence](#licence)
@@ -78,6 +84,15 @@ SeedStick plants **seed balls** (seeds packed in clay and compost) standing up, 
    exactly one ball drops from the magazine. It pushes the two jaws at the tip open and lands in the hole.
 4. **Confirm and log.** An infrared sensor sees the ball pass the window in the clear tube. Count, time, moisture
    and soil band are saved and can be read on a phone over the stick's own Wi-Fi.
+
+<p align="center">
+  <img src="docs/images/photos/detail-foot.jpg" alt="Planting foot with depth collar and capacitive moisture sensor" width="250">
+  <img src="docs/images/photos/detail-control-unit.jpg" alt="Handle and control unit with OLED and LEDs" width="250">
+  <img src="docs/images/photos/detail-magazine.jpg" alt="Magazine with seed balls above the metering wheel" width="250">
+</p>
+
+<p align="center"><em>Push in: the foot with its depth collar and moisture sensor. Read the soil: the control unit,
+here showing TROCKEN (dry). Release one: the magazine above the metering wheel.</em></p>
 
 | What it changes | |
 |---|---|
@@ -171,7 +186,7 @@ docs/
   design-decisions.md  engineering choices and lessons learned
   assembly.md        build order
   poster/            the A2 showcase poster (PDF)
-  images/            render, figure, poster and photos of the bought parts
+  images/            render, figure, poster, photos of the prototype, the showcase and the bought parts
 ```
 
 ## Design decisions
@@ -187,6 +202,18 @@ A few of the choices behind SeedStick; the full story, including what went wrong
   for 100 N pull and 200 N push. Modules clamp on and can be moved or reprinted.
 - **Safe power:** NiMH instead of LiPo, fuse plus breaker, and a diode so USB never powers the servo. After we
   damaged a laptop USB port, firmware 1.2 gained a Wi-Fi web console so set-up needs no cable.
+
+## Final showcase
+
+On 23 October 2026 we presented SeedStick live on stage at the Prince Henry Centre, UNSW. The judges gave us 1st
+place, and the visitors and participants voted it their favourite project.
+
+<p align="center">
+  <img src="docs/images/photos/showcase-stage.jpg" alt="Our team presenting SeedStick on stage at the final showcase" height="300">
+  <img src="docs/images/photos/showcase-demo.jpg" alt="Live demonstration of SeedStick on stage" height="300">
+</p>
+
+More about the event, the brief and the judging: [docs/build-a-thon.md](docs/build-a-thon.md).
 
 ## Poster
 
@@ -208,4 +235,5 @@ for the printers, tools and parts that made a six-week build possible.
 
 - Firmware and code: [MIT](LICENSE)
 - 3D models, laser file, documentation and images: [CC BY 4.0](LICENSE-hardware)
+- Photos of the final showcase (`docs/images/photos/showcase-*.jpg`): taken at the event, not covered by CC BY
 - Third-party components: [THIRD_PARTY.md](THIRD_PARTY.md)

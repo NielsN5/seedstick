@@ -10,6 +10,10 @@ and pitch it to university and industry judges at a final showcase.
 - 🏆 **1st place** out of 60 teams (about 300 participants), chosen by the judging panel.
 - 💚 **People's Choice Award**: voted the favourite project by the visitors and participants of the final showcase.
 
+<p align="center"><img src="images/photos/showcase-stage.jpg" alt="Our team presenting SeedStick at the final showcase" width="720"></p>
+
+<p align="center"><em>Presenting SeedStick at the final showcase, Prince Henry Centre, UNSW, 23 October 2026.</em></p>
+
 ## Format
 
 | Week | What happened |
