@@ -14,7 +14,7 @@ two jaws on M2 pivots, held shut by a small O-ring. The falling seed ball pushes
 hole; when the stick is pulled out, the ring closes them again.
 - *Lesson:* our first jaws had no edge below the ring, and the ring slid towards the tip. The final jaws have a
   seat with a lip that keeps the ring in place.
-- *Lesson:* the ring must be soft. A soft silicone ring needs only about a third of the ball's fall energy to open
+- *Lesson:* the ring must be soft. By calculation, a soft silicone ring needs only about a third of the ball's fall energy to open
   the jaws; a typical hard NBR ring would need most of it.
 - *Usage:* lift the stick about 2 cm before tapping, so the jaws have room to open in the soil.
 
@@ -23,7 +23,7 @@ lands at the same depth instead of depending on how hard someone pushes.
 
 **Standard tubes, printed joints.** The body is 25 mm PVC electrical conduit and a clear polycarbonate tube from the
 hardware store. Push-fit couplings join them; printed clamp sleeves around the couplings take the pull when the stick
-comes out of the soil (designed for 100 N pull and 200 N push). Every module clamps onto the tube, so parts can be
+comes out of the soil (design loads of 100 N pull and 200 N push, not measured). Every module clamps onto the tube, so parts can be
 moved, replaced or reprinted without taking the stick apart.
 
 **Printable without supports.** All printed parts except the power box print without supports (overhangs at most

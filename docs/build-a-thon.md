@@ -10,10 +10,6 @@ and pitch it to university and industry judges at a final showcase.
 - 🏆 **1st place** out of 60 teams (about 300 participants), chosen by the judging panel.
 - 💚 **People's Choice Award**: voted the favourite project by the visitors and participants of the final showcase.
 
-<p align="center"><img src="images/photos/showcase-stage.jpg" alt="Our team presenting SeedStick at the final showcase" width="720"></p>
-
-<p align="center"><em>Presenting SeedStick at the final showcase, Prince Henry Centre, UNSW, 23 October 2026.</em></p>
-
 ## Format
 
 | Week | What happened |
@@ -45,7 +41,7 @@ at the same depth, and a moisture check at every spot before it goes in).
 | Rule | How SeedStick meets it |
 |---|---|
 | Must be a mechatronic system: mechanical, electrical and software parts | dosing mechanism and jaws, sensors and power module, ESP32 firmware with logging and Wi-Fi |
-| Below 12 V and at most 10 A; fuses **and** circuit breakers are mandatory | 4.8 V NiMH pack, about 1.2 A peak; T2A glass fuse plus a 10 A blade circuit breaker, one main switch |
+| Below 12 V and at most 10 A; fuses **and** circuit breakers are mandatory | 4.8 V NiMH pack, about 1.2 A peak (calculated); T2A glass fuse plus a 10 A blade circuit breaker, one main switch |
 | Sharp edges enclosed | servo under a printed guard, metering wheel behind an acrylic cover, transport cap on the tip |
 | No hazardous materials; LiPo rules | NiMH cells instead of LiPo |
 | AUD 150 budget for purchased parts | about AUD 53 of purchased parts plus filament ([bill of materials](../hardware/bom.md)) |
@@ -56,7 +52,7 @@ at the same depth, and a moisture check at every spot before it goes in).
 | Criterion | Weight | What we showed |
 |---|---|---|
 | Creativity | 15 % | seed balls dosed one at a time by a metering wheel, a self-closing jaw tip that the falling ball opens |
-| Technical execution | 40 % | printed mechanism designed for 100 N pull and 200 N push, fused power module with diode isolation, firmware with self-test, IR confirmation, log and web console |
+| Technical execution | 40 % | printed mechanism designed for 100 N pull and 200 N push (design loads, not measured), fused power module with diode isolation, firmware with self-test, IR confirmation, log and web console |
 | Design | 10 % | depth stop instead of judging depth by eye, grip with the touch pad on the handle, display and LEDs facing the user, printed parts in one consistent style |
 | Sustainability and solution | 20 % | answers the restoration brief: less labour per seedling spot, consistent depth, soil check, proof of work |
 | Presentation | 15 % | A2 poster, interactive figure of the planting cycle, live demonstration at the booth |

@@ -14,7 +14,7 @@ is the power module in its own box on the tube.
 GND (black): battery minus, both capacitors, servo brown, ESP32 GND, both blue rails
 ```
 
-- **Rulebook limits:** 4.8 to 5.6 V (below 12 V), peak about 1.2 A (servo 0.7 A, ESP32 0.4 A, modules 0.1 A),
+- **Rulebook limits:** 4.8 to 5.6 V (below 12 V), calculated peak about 1.2 A (servo 0.7 A, ESP32 0.4 A, modules 0.1 A),
   far below 10 A; fuse **and** circuit breaker as required.
 - **Diode:** with USB plugged in, the computer supplies only the ESP32, not the servo or the battery. Together with
   the 470 µF capacitor it also keeps the servo's start-up current away from the ESP32. It costs about 0.4 V.

@@ -9,13 +9,14 @@
 [![Code: MIT](https://img.shields.io/badge/code-MIT-blue)](LICENSE)
 [![Hardware: CC BY 4.0](https://img.shields.io/badge/hardware-CC%20BY%204.0-lightgrey)](LICENSE-hardware)
 
-SeedStick is a hand-held planting tool for land restoration. It checks the soil, sets each seed ball at the same
-depth and counts every one, so planting goes faster without losing care.
+**Problem:** restoring degraded land is slow manual work. Seedlings are placed by hand, a few hundred per person per
+day, and seeds sown over large areas often germinate poorly.
 
-🏆 **1st place at the UNSW Build-a-thon 2026** (RAMSoc × WIT with UNSW Founders, track: restoration), out of 60 teams
-and about 300 participants.<br>
-💚 **People's Choice Award**: voted the favourite project by the visitors and participants of the final showcase at
-the Prince Henry Centre, UNSW, on 23 October 2026.
+**Our answer:** SeedStick, a hand-held planting tool. It checks the soil moisture, sets one seed ball per tap at a
+fixed depth, confirms it with an infrared sensor and logs it, so planting needs no bending, digging or counting.
+
+**Result:** 🏆 **1st place** of 60 teams (about 300 participants) and 💚 **People's Choice Award** at the
+**UNSW Build-a-thon 2026** (RAMSoc × WIT with UNSW Founders, track: restoration).
 
 <p align="center">
   <img src="docs/images/photos/seedstick-trophies.jpg" alt="The finished SeedStick prototype leaning against a tree, with both trophies" height="500">
@@ -27,31 +28,23 @@ the Prince Henry Centre, UNSW, on 23 October 2026.
 magazine, metering wheel, handle with control unit, power module, sight window with IR sensor and the planting foot
 with its moisture sensor.</em></p>
 
-## Contents
-
-- [Highlights](#highlights)
-- [The challenge](#the-challenge-restoration-still-moves-at-hand-speed)
-- [Our solution](#our-solution-push-read-release-confirm)
-- [System overview](#system-overview)
-- [Specifications](#specifications)
-- [Build your own](#build-your-own)
-- [Repository structure](#repository-structure)
-- [Design decisions](#design-decisions)
-- [Final showcase](#final-showcase)
-- [Poster](#poster)
-- [Team and acknowledgements](#team-and-acknowledgements)
-- [Licence](#licence)
+**See it move:** the [interactive figure](https://nielsn5.github.io/seedstick/) plays the whole planting cycle step by
+step. The A2 [poster](docs/poster/SeedStick_Poster_A2.pdf) shows the project on one page.
 
 ## Highlights
 
-- **One seed ball per tap**: a servo-driven metering wheel releases exactly one ball from a magazine of ten.
-- **Same depth every time**: a depth collar and a self-closing jaw tip set every ball 28 mm deep.
+- **One seed ball per tap**: a servo-driven metering wheel releases one ball from a magazine of about ten.
+- **Fixed planting depth**: a depth collar and a self-closing jaw tip are designed to set every ball 28 mm deep.
 - **Soil check before planting**: a capacitive moisture sensor on the foot shows dry, good or wet.
 - **Every ball confirmed and logged**: an infrared sensor counts the falling ball; the log is read on a phone over
   the stick's own Wi-Fi.
 - **Safe and repairable**: 4.8 V NiMH, fuse plus circuit breaker, one main switch; 24 printed parts on standard
   PVC and polycarbonate tubes, screwed together with heat-set inserts and nuts.
 - **Fully documented**: STL files, wiring, firmware, bill of materials, assembly guide and an interactive figure.
+
+**Checked on the finished stick:** dosing by tap, infrared counting, moisture reading in real soil, and the Wi-Fi
+page with log download and web console. Values in this README that we did not measure (depth, loads, weight of the
+printed parts, peak current) are design values or calculations.
 
 ## The challenge: restoration still moves at hand speed
 
@@ -139,16 +132,16 @@ chain: [electronics/wiring.md](electronics/wiring.md). Firmware: [firmware/READM
 | | |
 |---|---|
 | Length | 1.26 m |
-| Planting depth | 28 mm to the bottom of the seed ball (depth collar Ø 80 mm, tip 30 mm deep) |
+| Planting depth | 28 mm to the bottom of the seed ball by design (depth collar Ø 80 mm, tip 30 mm deep) |
 | Seed balls | Ø 15.5 ± 0.5 mm, magazine for about 10 balls |
 | Dosing | SG90 servo, metering wheel with two pockets, one ball per 180° turn |
 | Sensing | capacitive soil moisture sensor, TCRT5000 infrared ball counter, battery voltage |
 | User interface | TTP223 touch pad, 0.96" OLED, green and red LED |
 | Controller | ESP32 dev board on a breadboard inside the handle housing |
-| Power | 4 × AA NiMH (4.8 V), T2A fuse, 10 A circuit breaker, main switch; peak about 1.2 A |
+| Power | 4 × AA NiMH (4.8 V), T2A fuse, 10 A circuit breaker, main switch; calculated peak about 1.2 A |
 | Connectivity | Wi-Fi access point "SeedStick": live status, CSV log download, web console |
 | Structure | 25 mm PVC conduit and a polycarbonate sight tube, joined by printed couplings and clamp sleeves |
-| Printed parts | 24 device parts in PETG, PLA and TPU (about 565 g), plus a showcase stand and printable dummy balls |
+| Printed parts | 24 device parts in PETG, PLA and TPU (about 565 g, estimated from the models), plus a showcase stand and printable dummy balls |
 | Cost | about AUD 53 of purchased parts plus filament, within the AUD 150 budget ([bill of materials](hardware/bom.md)) |
 
 ## Build your own
@@ -199,7 +192,7 @@ A few of the choices behind SeedStick; the full story, including what went wrong
 - **Self-closing tip:** two jaws held shut by a soft O-ring keep soil out while pushing in; the falling ball opens
   them. Our first jaws let the ring slide off, so the final ones have a seat with a lip.
 - **Off-the-shelf tubes, printed joints:** PVC conduit and a clear polycarbonate tube, joined by clamp sleeves sized
-  for 100 N pull and 200 N push. Modules clamp on and can be moved or reprinted.
+  for design loads of 100 N pull and 200 N push (not measured). Modules clamp on and can be moved or reprinted.
 - **Safe power:** NiMH instead of LiPo, fuse plus breaker, and a diode so USB never powers the servo. After we
   damaged a laptop USB port, firmware 1.2 gained a Wi-Fi web console so set-up needs no cable.
 
@@ -209,9 +202,10 @@ On 23 October 2026 we presented SeedStick live on stage at the Prince Henry Cent
 place, and the visitors and participants voted it their favourite project.
 
 <p align="center">
-  <img src="docs/images/photos/showcase-stage.jpg" alt="Our team presenting SeedStick on stage at the final showcase" height="300">
-  <img src="docs/images/photos/showcase-demo.jpg" alt="Live demonstration of SeedStick on stage" height="300">
+  <img src="docs/images/photos/showcase-team.jpg" alt="Our team on stage with SeedStick at the final showcase" height="420">
 </p>
+
+<p align="center"><em>Our team on stage with SeedStick, 23 October 2026.</em></p>
 
 More about the event, the brief and the judging: [docs/build-a-thon.md](docs/build-a-thon.md).
 
@@ -223,10 +217,14 @@ The A2 poster from the final showcase: [docs/poster/SeedStick_Poster_A2.pdf](doc
 
 ## Team and acknowledgements
 
-SeedStick was designed, built and presented by our Australian–German team at the UNSW Build-a-thon 2026.
+SeedStick was designed, built and presented by a two-person Australian–German team (team name: Archiel) at the UNSW
+Build-a-thon 2026.
 
-- [@NielsN5](https://github.com/NielsN5)
-- Archie Kater ([@KateredDesign](https://github.com/KateredDesign))
+- **Niels** ([@NielsN5](https://github.com/NielsN5))
+- **Archie Kater** ([@KateredDesign](https://github.com/KateredDesign))
+
+Both of us worked on every area together: CAD and printed parts, electronics, firmware, poster, pitch and
+documentation.
 
 Thanks to the organisers and mentors of **RAMSoc**, **WIT** and **UNSW Founders**, and to the **UNSW makerspaces**
 for the printers, tools and parts that made a six-week build possible.
@@ -235,5 +233,5 @@ for the printers, tools and parts that made a six-week build possible.
 
 - Firmware and code: [MIT](LICENSE)
 - 3D models, laser file, documentation and images: [CC BY 4.0](LICENSE-hardware)
-- Photos of the final showcase (`docs/images/photos/showcase-*.jpg`): taken at the event, not covered by CC BY
+- Photo of the final showcase (`docs/images/photos/showcase-team.jpg`): not covered by CC BY
 - Third-party components: [THIRD_PARTY.md](THIRD_PARTY.md)
