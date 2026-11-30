@@ -24,7 +24,7 @@ From the tip upwards:
 
 ## The planting cycle
 
-1. **Push in.** The depth collar stops the stick: the tip is always 30 mm deep, and every seed ball ends up
+1. **Push in.** The depth collar stops the stick: by design the tip is 30 mm deep and every seed ball ends up
    28 mm deep (12 mm of soil over a 16 mm ball).
 2. **Read the moisture.** A capacitive sensor measures the soil around the blade. The firmware averages the reading,
    converts it to a percentage between the calibrated "air" and "water" values and shows a band: dry (below 30 %),

@@ -69,8 +69,8 @@ criteria: [docs/build-a-thon.md](docs/build-a-thon.md).
 
 SeedStick plants **seed balls** (seeds packed in clay and compost) standing up, one spot after the other:
 
-1. **Push in.** The depth stop sets every seed ball at the same depth: 28 mm, that is 12 mm of soil over a 16 mm
-   ball.
+1. **Push in.** The depth stop is designed to set every seed ball at the same depth: 28 mm, that is 12 mm of soil
+   over a 16 mm ball.
 2. **Read the soil.** The capacitive moisture sensor on the foot shows dry, good or wet before you commit; a green
    LED means "plant here". (The main firmware shows the German labels TROCKEN, GEEIGNET, NASS.)
 3. **Release one.** Lift the stick about 2 cm and tap the touch pad: a servo turns the metering wheel 180° and
@@ -81,7 +81,7 @@ SeedStick plants **seed balls** (seeds packed in clay and compost) standing up, 
 <p align="center">
   <img src="docs/images/photos/detail-foot.jpg" alt="Planting foot with depth collar and capacitive moisture sensor" width="250">
   <img src="docs/images/photos/detail-control-unit.jpg" alt="Handle and control unit with OLED and LEDs" width="250">
-  <img src="docs/images/photos/detail-magazine.jpg" alt="Magazine with seed balls above the metering wheel" width="250">
+  <img src="docs/images/photos/detail-magazine.jpg" alt="Magazine with balls above the metering wheel" width="250">
 </p>
 
 <p align="center"><em>Push in: the foot with its depth collar and moisture sensor. Read the soil: the control unit,
